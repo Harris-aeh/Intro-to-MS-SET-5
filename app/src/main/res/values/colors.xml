@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dungeon palette -->
+    <color name="bg">#1A1A2E</color>               <!-- deep navy-slate -->
+    <color name="bg_surface">#16213E</color>        <!-- darker card/surface -->
+    <color name="bg_room">#0F3460</color>           <!-- chamber floor -->
+    <color name="accent">#E94560</color>            <!-- crimson accent -->
+
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_dim">#7A7A8C</color>
+    <color name="text_coords">#C0A060</color>       <!-- parchment gold -->
+
+    <!-- Door states -->
+    <color name="door_open">#C8860A</color>         <!-- amber torch — passable -->
+    <color name="door_open_press">#E8A020</color>   <!-- brighter on press -->
+    <color name="door_blocked">#2A2A3E</color>      <!-- near-black stone — blocked -->
+    <color name="door_blocked_text">#44445A</color> <!-- barely visible text -->
+</resources>

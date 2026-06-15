@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="32dp">
+
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="2"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Accent line top -->
+        <View
+            android:layout_width="48dp"
+            android:layout_height="3dp"
+            android:background="@color/accent"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.1"
+            android:text="YOU WIN"
+            android:textColor="@color/text_primary"
+            android:textSize="44sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You found the exit."
+            android:textSize="15sp"
+            android:textColor="@color/text_dim"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Accent line bottom -->
+        <View
+            android:layout_width="48dp"
+            android:layout_height="3dp"
+            android:background="@color/accent"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="2"/>
+
+    <Button
+        android:id="@+id/btnRestart"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="PLAY AGAIN"
+        android:textSize="15sp"
+        android:letterSpacing="0.1"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/btn_primary"
+        android:stateListAnimator="@null"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnMenu"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="BACK TO MENU"
+        android:textSize="15sp"
+        android:letterSpacing="0.1"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/btn_secondary"
+        android:stateListAnimator="@null"/>
+
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

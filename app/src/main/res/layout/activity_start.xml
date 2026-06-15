@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="32dp">
+
+    <!-- Top spacer -->
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="2"/>
+
+    <!-- Title block -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.15"
+            android:text="MAZE"
+            android:textColor="@color/text_primary"
+            android:textSize="52sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="M A Z E"
+            android:textSize="22sp"
+            android:letterSpacing="0.4"
+            android:textColor="@color/accent"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Divider line -->
+        <View
+            android:layout_width="80dp"
+            android:layout_height="2dp"
+            android:background="@color/accent"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Find the exit. Escape the dungeon."
+            android:textSize="14sp"
+            android:textColor="@color/text_dim"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- Middle spacer -->
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="2"/>
+
+    <!-- Start button -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/btn_primary"
+        android:letterSpacing="0.1"
+        android:stateListAnimator="@null"
+        android:text="START"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Bottom spacer -->
+    <View android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
